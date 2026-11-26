@@ -30,12 +30,12 @@ I care about building reliable, maintainable software that solves real business 
 
 ## Favorite Tools
 
-| Category | Technologies & Tools |
+| Category | Stack |
 | :--- | :--- |
-| **Backend & Messaging** | ![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=00E5FF) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=00E5FF) ![PHP](https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php&logoColor=00E5FF) ![Laravel](https://img.shields.io/badge/Laravel-0d1117?style=flat-square&logo=laravel&logoColor=00E5FF) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-0d1117?style=flat-square&logo=apachekafka&logoColor=00E5FF) |
-| **Frontend & Mobile** | ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00E5FF) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00E5FF) ![Angular](https://img.shields.io/badge/Angular-0d1117?style=flat-square&logo=angular&logoColor=00E5FF) ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00E5FF) ![React Native](https://img.shields.io/badge/React%20Native-0d1117?style=flat-square&logo=react&logoColor=00E5FF) ![Ionic](https://img.shields.io/badge/Ionic-0d1117?style=flat-square&logo=ionic&logoColor=00E5FF) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00E5FF) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=00E5FF) ![MariaDB](https://img.shields.io/badge/MariaDB-0d1117?style=flat-square&logo=mariadb&logoColor=00E5FF) |
-| **DevOps & Workflow** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=00E5FF) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=00E5FF) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=00E5FF) ![Scrum](https://img.shields.io/badge/Scrum-0d1117?style=flat-square&logo=scrumalliance&logoColor=00E5FF) |
+| **Backend & Messaging** | <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,kafka&theme=dark" height="44" alt="Backend & Messaging" /> |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=ts,js,angular,react&theme=dark" height="44" alt="Frontend & Mobile" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" height="44" alt="Databases" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,linux,git&theme=dark" height="44" alt="DevOps & Tools" /> |
 
 ---
 
